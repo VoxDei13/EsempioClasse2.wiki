@@ -1,0 +1,1 @@
+footer della wiki
