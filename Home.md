@@ -2,7 +2,7 @@
 Link esempio:
 [esempio] (www.google.com)
 
-Link pagina intera 
+Link pagina interna 
 [[Home]]
 
 
