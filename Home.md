@@ -1,4 +1,6 @@
 Welcome to the EsempioClasse2 wiki!
 
-link 
-[pippo] (www.google.com)
+link esempio:
+[esempio] (www.google.com)
+<www.google.com>
+
