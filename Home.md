@@ -1,6 +1,8 @@
-Welcome to the EsempioClasse2 wiki!
 
-link esempio:
+Link esempio:
 [esempio] (www.google.com)
 
+Link pagina intera 
 [[Home]]
+
+
