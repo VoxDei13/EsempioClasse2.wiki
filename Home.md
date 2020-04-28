@@ -1,6 +1,6 @@
 
 Link esempio
-[esempio] www.google.com
+www.google.com
 
 Link pagina interna 
 [[Home]]
